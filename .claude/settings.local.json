@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(winget install:*)",
+      "Bash(python -m venv venv)",
+      "Bash(venv/Scripts/pip install:*)",
+      "Bash(venv/Scripts/activate)",
+      "Bash(source venv/Scripts/activate)",
+      "Bash(python app.py)"
+    ]
+  }
+}
